@@ -1,0 +1,35 @@
+# LateNightBirds
+
+> LateNightBirds LLC is an AI marketing and automation agency.
+
+## Main pages
+
+- [Home](https://latenightbirds.com/): services and contact
+- [About](https://latenightbirds.com/about/): the company and its Head of Ideas, Nasir Uddin Shamim
+- [Blog](https://latenightbirds.com/blog/): articles on SEO, AI search, content and marketing automation
+- [Fliplo](https://latenightbirds.com/fliplo/): a simple frame-by-frame animation app for iPhone and iPad
+
+## Articles
+
+- [How to Automate SEO with Claude: 13 Prompts, a Workflow and a Checklist](https://latenightbirds.com/blog/how-to-automate-seo-with-claude/): Automate SEO work with Claude: what data to gather, 13 copy-ready prompts and a checklist you can run every month.
+- [Email Automation That Gets Replies: 5 Workflows to Set Up Now](https://latenightbirds.com/blog/email-automation-workflows-every-business-needs/): Five email automation workflows handle onboarding, lead follow-up, re-engagement, post-purchase care and reviews.
+- [Does AI Content Hurt SEO? Here Is What Google Actually Says](https://latenightbirds.com/blog/does-ai-generated-content-hurt-seo/): Search engines focus on whether content is helpful, accurate and original, not on whether AI was involved.
+- [The Best AI Tools for Content Marketing (and How to Use Them Well)](https://latenightbirds.com/blog/best-ai-tools-for-content-marketing/): AI tools can speed up research, outlining, editing and reporting for content teams.
+- [Launch Your Website Like a Pro: The Marketing Checklist](https://latenightbirds.com/blog/website-launch-marketing-checklist/): A new website is only the start. Use this checklist to prepare search, analytics, content and outreach before launch, and the follow-up work that makes the...
+- [Content Marketing That Converts: A Step-by-Step Strategy](https://latenightbirds.com/blog/content-marketing-strategy-step-by-step/): A content marketing strategy turns articles, videos and guides into a steady source of leads.
+- [How Long Does SEO Really Take? A Realistic Timeline, No Hype](https://latenightbirds.com/blog/how-long-does-seo-take/): Most businesses see early SEO progress in three to six months and meaningful growth over a year.
+- [Marketing Automation for Small Business: Work Less, Follow Up Faster](https://latenightbirds.com/blog/what-is-marketing-automation-small-business-guide/): Marketing automation uses software and AI to handle repetitive marketing tasks like follow-ups, reporting and lead nurturing.
+- [Backlinks That Last: Ethical Link Building Without the Spam](https://latenightbirds.com/blog/ethical-link-building-guide/): Backlinks still matter for SEO and for AI trust. This guide explains how to earn links that last, which tactics to avoid, and how to run outreach that...
+- [Get Quoted by ChatGPT, Claude and Perplexity: The Visibility Playbook](https://latenightbirds.com/blog/how-to-get-cited-by-chatgpt-claude-and-perplexity/): AI assistants recommend businesses they can find, verify and trust. Learn what makes a brand citable and the steps that improve your chances of being...
+- [AI SEO Explained: How to Win in Google and in AI Answers](https://latenightbirds.com/blog/what-is-ai-seo-and-how-to-do-it/): AI SEO means optimizing your content so it ranks in Google and gets quoted by AI assistants like ChatGPT, Claude and Perplexity.
+- [Is AI Killing SEO & Internet Marketing?](https://latenightbirds.com/blog/is-ai-killing-seo-internet-marketing/): Is AI killing SEO and internet marketing? A plain look at what is changing, what is not, and what it means for people who work in the field.
+- [Why Consistency Matters In Blogging? (9 Reasons)](https://latenightbirds.com/blog/why-consistency-matters-in-blogging-9-reasons/): Nine reasons consistency matters in blogging, and why publishing on a regular schedule helps your blog grow.
+- [Ways To Search On Google That Always Gives You Better Result (10 Tricks)](https://latenightbirds.com/blog/ways-to-search-on-google-that-always-gives-you-better-result-10-tricks/): Ten simple Google search tricks that help you find better results faster.
+- [I Don’t Feel Like Writing & Blogging! (& The Fixes)](https://latenightbirds.com/blog/i-dont-feel-like-writing-blogging-the-fixes/): Lost the drive to write or blog? Here are the common reasons it happens and practical fixes to get you publishing again.
+
+## Fliplo guides
+
+- [How to make a GIF on your iPhone](https://latenightbirds.com/fliplo/guides/make-a-gif-on-iphone/): Draw your own animated GIF on iPhone or iPad, frame by frame, and share it to Messages, social apps or Photos. A step by step guide using Fliplo.
+- [Onion skinning explained for beginners](https://latenightbirds.com/fliplo/guides/onion-skinning-explained/): What onion skinning is, why animators use it, and how to use it to draw smooth frame-by-frame animation on iPhone and iPad.
+- [Animate a bouncing ball in 12 frames](https://latenightbirds.com/fliplo/guides/animate-a-bouncing-ball/): A classic first animation exercise: a bouncing ball in 12 frames. Learn spacing, squash and stretch and looping on iPhone or iPad.
+- [Flipbook animation ideas for kids](https://latenightbirds.com/fliplo/guides/flipbook-animation-ideas-for-kids/): Twelve simple animation ideas for kids to draw on an iPad or iPhone, from a growing flower to a bouncing ball, plus tips for getting started.
