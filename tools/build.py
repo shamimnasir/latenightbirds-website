@@ -116,6 +116,55 @@ def load_posts():
     return posts
 
 
+# ---------- search snippets ----------
+# Descriptions for posts whose opening lines make a poor search snippet.
+META_DESC = {
+    "i-dont-feel-like-writing-blogging-the-fixes": "Lost the drive to write or blog? Here are the common reasons it happens and practical fixes to get you publishing again.",
+    "is-ai-killing-seo-internet-marketing": "Is AI killing SEO and internet marketing? A plain look at what is changing, what is not, and what it means for people who work in the field.",
+    "ways-to-search-on-google-that-always-gives-you-better-result-10-tricks": "Ten simple Google search tricks that help you find better results faster.",
+    "why-consistency-matters-in-blogging-9-reasons": "Nine reasons consistency matters in blogging, and why publishing on a regular schedule helps your blog grow.",
+    "how-to-automate-seo-with-claude": "Automate SEO work with Claude: what data to gather, 13 copy-ready prompts and a checklist you can run every month.",
+}
+
+
+def page_title(title, brand="LateNightBirds"):
+    """Add the brand only when the result still fits in a search result."""
+    full = f"{title} | {brand}"
+    return full if len(full) <= 65 else title
+
+
+def meta_desc(slug, text, limit=160):
+    """Whole sentences up to the limit, or a clean cut at a word."""
+    if slug in META_DESC:
+        return META_DESC[slug]
+    if len(text) <= limit:
+        return text
+    out = ""
+    for s in re.split(r"(?<=[.!?])\s+", text):
+        if len(out) + len(s) + 1 > limit:
+            break
+        out = f"{out} {s}".strip()
+    if len(out) >= 70:
+        return out
+    return text[: limit - 3].rsplit(" ", 1)[0].rstrip(",;:.") + "..."
+
+
+def llms_txt(posts):
+    """Plain-text map of the site for AI assistants (llmstxt.org)."""
+    lines = ["# LateNightBirds", "",
+             "> LateNightBirds LLC is an AI marketing and automation agency.", "",
+             "## Main pages", "",
+             f"- [Home]({SITE}/): services and contact",
+             f"- [About]({SITE}/about/): the company and its Head of Ideas, {AUTHOR['name']}",
+             f"- [Blog]({SITE}/blog/): articles on SEO, AI search, content and marketing automation",
+             f"- [Fliplo]({SITE}/fliplo/): a simple frame-by-frame animation app for iPhone and iPad", "",
+             "## Articles", ""]
+    lines += [f"- [{p['title']}]({SITE}/blog/{p['slug']}/): {meta_desc(p['slug'], p['excerpt'])}" for p in posts]
+    lines += ["", "## Fliplo guides", ""]
+    lines += [f"- [{g['title']}]({SITE}/fliplo/guides/{g['slug']}/): {g['desc']}" for g in GUIDES]
+    return "\n".join(lines) + "\n"
+
+
 # ---------- shared chrome ----------
 def head(title, desc, path, og_type="website", extra=""):
     t = html.escape(title)
@@ -419,7 +468,7 @@ def post_page(p, posts):
     extra = (f'<meta property="article:published_time" content="{p["iso"]}">'
              f'<script type="application/ld+json">{json.dumps(ld)}</script>'
              + (f'<script type="application/ld+json">{json.dumps(fq)}</script>' if faqs else ""))
-    out = head(f'{p["title"]} | LateNightBirds', p["excerpt"], url, og_type="article", extra=extra)
+    out = head(page_title(p["title"]), meta_desc(p["slug"], p["excerpt"]), url, og_type="article", extra=extra)
     out += header("blog")
     others = [x for x in posts if x["slug"] != p["slug"]][:3]
     out += f'''<main id="main"><article class="article">
@@ -751,6 +800,7 @@ def main():
     sm = ['<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sm += [f"<url><loc>{SITE}{u}</loc></url>" for u in urls] + ["</urlset>"]
     write("sitemap.xml", "\n".join(sm) + "\n")
+    write("llms.txt", llms_txt(posts))
     write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
     bad = [f for f in list(ROOT.glob("*.html")) + list(ROOT.glob("blog/**/*.html")) + list(ROOT.glob("fliplo/**/*.html")) if re.search("[–—]", f.read_text())]
     print(f"built {len(posts)} posts; files containing long dashes: {[str(b) for b in bad]}")
